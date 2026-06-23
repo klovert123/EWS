@@ -52,6 +52,7 @@
                 </div>
             </div>
             
+            <!-- Desktop Nav -->
             <nav class="hidden md:flex space-x-8 font-medium">
                 <a href="#services" class="text-gray-600 hover:text-brand-red transition-colors">Services</a>
                 <a href="#upcountry" class="text-gray-600 hover:text-brand-red transition-colors">Upcountry Hub</a>
@@ -59,10 +60,31 @@
                 <a href="#flyer-details" class="text-gray-600 hover:text-brand-red transition-colors">Verification</a>
             </nav>
 
-            <div class="flex items-center space-x-3">
-                <a href="https://wa.me/254757834831" target="_blank" class="bg-emerald-600 text-white px-5 py-2.5 rounded-full font-semibold flex items-center gap-2 hover:bg-emerald-700 transition-all shadow-sm">
+            <!-- Desktop Action Button -->
+            <div class="hidden md:flex items-center space-x-3">
+                <a href="https://wa.me/254757834831?text=Hi%20Soye!%20I'd%20like%20to%20book%20an%20errand." target="_blank" class="bg-emerald-600 text-white px-5 py-2.5 rounded-full font-semibold flex items-center gap-2 hover:bg-emerald-700 transition-all shadow-sm">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
                     <span>Chat Soye</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="text-brand-black focus:outline-none p-2">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg absolute w-full left-0">
+            <div class="px-4 pt-4 pb-6 space-y-2 flex flex-col">
+                <a href="#services" class="mobile-link block px-3 py-3 text-base font-medium text-gray-800 hover:text-brand-red hover:bg-red-50 rounded-lg transition-colors">Services</a>
+                <a href="#upcountry" class="mobile-link block px-3 py-3 text-base font-medium text-gray-800 hover:text-brand-red hover:bg-red-50 rounded-lg transition-colors">Upcountry Hub</a>
+                <a href="#calculator" class="mobile-link block px-3 py-3 text-base font-medium text-gray-800 hover:text-brand-red hover:bg-red-50 rounded-lg transition-colors">Fee Calculator</a>
+                <a href="#flyer-details" class="mobile-link block px-3 py-3 text-base font-medium text-gray-800 hover:text-brand-red hover:bg-red-50 rounded-lg transition-colors">Verification</a>
+                <a href="https://wa.me/254757834831?text=Hi%20Soye!%20I'd%20like%20to%20book%20an%20errand." target="_blank" class="mt-4 block text-center bg-emerald-600 text-white px-5 py-3 rounded-xl font-semibold hover:bg-emerald-700 transition-all shadow-sm">
+                    <i class="fa-brands fa-whatsapp text-lg mr-2"></i> Chat Soye
                 </a>
             </div>
         </div>
@@ -89,7 +111,7 @@
                         <a href="#services" class="bg-brand-black text-white px-8 py-4 rounded-xl font-bold text-center glow-hover hover:bg-brand-red transition-all duration-300">
                             See How You Save
                         </a>
-                        <a href="https://wa.me/254781875937" target="_blank" class="border-2 border-brand-black text-brand-black hover:bg-brand-black hover:text-white px-8 py-4 rounded-xl font-bold text-center transition-all duration-300 flex items-center justify-center gap-2">
+                        <a href="https://wa.me/254781875937?text=Hi%20Soye!%20I'd%20like%20to%20book%20an%20errand." target="_blank" class="border-2 border-brand-black text-brand-black hover:bg-brand-black hover:text-white px-8 py-4 rounded-xl font-bold text-center transition-all duration-300 flex items-center justify-center gap-2">
                             <i class="fa-brands fa-whatsapp text-xl"></i>
                             Secondary Line
                         </a>
@@ -166,7 +188,7 @@
                         3
                     </div>
                     <h3 class="text-xl font-bold mb-3">Courier Drop-offs & Delivery</h3>
-                    <p class="text-gray-600">I safely transport your purchased goods to your preferred upcountry matatu or bus parcel station (Easycoach, 2NK, Modern Coast, etc.).</p>
+                    <p class="text-gray-600">I safely transport your purchased goods to your preferred bus parcel station (Buscar, Wamo, Zafanana, Abuya,  etc.).</p>
                 </div>
 
                 <!-- Service 4 -->
@@ -175,7 +197,7 @@
                         4
                     </div>
                     <h3 class="text-xl font-bold mb-3">Online Shop Legitimacy Check</h3>
-                    <p class="text-gray-600">Don't get scammed. Before you send money to an Instagram or Facebook vendor, I will visit their physical Nairobi shop to confirm they are legitimate.</p>
+                    <p class="text-gray-600">Don't get scammed. Before you send money to an Instagram or Tiktok vendor, I will visit their physical Nairobi shop to confirm they are legitimate.</p>
                 </div>
 
                 <!-- Service 5 -->
@@ -283,7 +305,7 @@
                             <span class="text-gray-500 text-xs font-semibold uppercase tracking-wider block">Your Errand Fee</span>
                             <span id="calculated-total" class="text-4xl font-bold text-brand-red">KES 500</span>
                         </div>
-                        <a href="https://wa.me/254757834831?text=Hi%20Soye!%20I'm%20from%20out%20of%20town%20and%20need%20an%20errand%20run." target="_blank" class="bg-brand-black text-white hover:bg-brand-red text-center px-6 py-3.5 rounded-xl font-bold transition-all text-sm shadow-sm">
+                        <a href="https://wa.me/254757834831?text=Hi%20Soye!%20I'd%20like%20to%20book%20an%20errand." target="_blank" class="bg-brand-black text-white hover:bg-brand-red text-center px-6 py-3.5 rounded-xl font-bold transition-all text-sm shadow-sm">
                             Book Errand on WhatsApp
                         </a>
                     </div>
@@ -297,7 +319,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
             <h2 class="text-3xl font-bold">Trust & Transparency</h2>
             <p class="text-gray-600 max-w-2xl mx-auto">
-                Because you are sending me money from outside Nairobi, trust is my biggest currency. Our business operates transparently as structured in our official commercial release catalogued in file <strong class="text-brand-red">1001885123.jpg</strong>. Feel free to verify my numbers and services.
+                Because you are sending me money from outside Nairobi, trust is my biggest currency. Our business operates transparently and with integrity. Feel free to verify my numbers and services.
             </p>
             <div class="inline-flex flex-col sm:flex-row gap-6 bg-brand-lightBg p-6 rounded-2xl border border-gray-100 max-w-lg mx-auto text-left">
                 <div class="space-y-1">
@@ -347,14 +369,46 @@
         </div>
     </footer>
 
-    <!-- Interactive script for calculator -->
+    <!-- Interactive scripts -->
     <script>
+        // Pricing Calculator
         function calculateFee() {
             const baseFee = parseInt(document.getElementById('calc-service').value);
             const distanceFee = parseInt(document.getElementById('calc-distance').value);
             const total = baseFee + distanceFee;
             document.getElementById('calculated-total').innerText = 'KES ' + total;
         }
+
+        // Mobile Navbar Toggle Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const icon = mobileMenuBtn.querySelector('i');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            // Toggle menu visibility
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                
+                // Swap icon between hamburger and close (X)
+                if (mobileMenu.classList.contains('hidden')) {
+                    icon.classList.remove('fa-xmark');
+                    icon.classList.add('fa-bars');
+                } else {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-xmark');
+                }
+            });
+
+            // Close menu when a link is clicked
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    icon.classList.remove('fa-xmark');
+                    icon.classList.add('fa-bars');
+                });
+            });
+        });
     </script>
 </body>
 </html>
